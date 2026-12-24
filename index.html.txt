@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя практика в МВД</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1f2a37; background: #f4f1ea; line-height: 1.65; }
+  header { background: linear-gradient(135deg, #14284b, #27497f); color: #fff; padding: 90px 20px; text-align: center; }
+  header h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.15; margin-bottom: 16px; }
+  header p { max-width: 640px; margin: 0 auto; font-size: 18px; color: #d9e2f2; }
+  nav { position: sticky; top: 0; z-index: 5; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; padding: 14px 20px; }
+  nav a { color: #27497f; text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  section { max-width: 1080px; margin: 0 auto; padding: 60px 20px 10px; scroll-margin-top: 50px; }
+  h2 { font-size: 30px; color: #14284b; margin-bottom: 18px; }
+  h3 { color: #14284b; margin-bottom: 8px; }
+  section p + p { margin-top: 14px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+  .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(20,40,75,.09); }
+  .card svg { display: block; width: 100%; height: 180px; background: #e4eaf4; }
+  .card div { padding: 20px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+  figure { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(20,40,75,.09); }
+  figure img { display: block; width: 100%; height: 340px; object-fit: cover; }
+  figcaption { padding: 14px 18px; font-size: 15px; color: #4b5768; }
+  ol { padding-left: 24px; }
+  ol li { margin-bottom: 10px; }
+  .final { background: #14284b; color: #fff; border-radius: 18px; padding: 40px 30px; }
+  .final h2 { color: #fff; }
+  footer { text-align: center; padding: 50px 20px 30px; color: #6b7280; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Моя практика в МВД</h1>
+  <p>Как я работал с документами, сшивал дела, составлял описи и наводил порядок в архиве</p>
+</header>
+
+<nav>
+  <a href="#about">О практике</a>
+  <a href="#tasks">Что я делал</a>
+  <a href="#process">Путь дела</a>
+  <a href="#photos">Фотографии</a>
+  <a href="#result">Впечатления</a>
+</nav>
+
+<section id="about">
+  <h2>О практике</h2>
+  <p>Я проходил практику в подразделении МВД и занимался работой с документами. За каждым обращением стоит немало бумаг, и все их нужно правильно оформить, собрать в дело и сохранить.</p>
+  <p>Моей задачей было помогать с этим: готовить документы к сшиванию, составлять описи, складывать готовые дела в коробки и разбираться в архиве.</p>
+</section>
+
+<section id="tasks">
+  <h2>Что именно я делал</h2>
+  <div class="cards">
+
+    <article class="card">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Лист с отверстиями для сшивания">
+        <rect x="100" y="20" width="120" height="145" rx="4" fill="#fff" stroke="#9aa9c2" stroke-width="2"/>
+        <circle cx="116" cy="68" r="6" fill="#27497f"/>
+        <circle cx="116" cy="116" r="6" fill="#27497f"/>
+        <path d="M136 50H202M136 70H202M136 90H202M136 110H202M136 130H180" stroke="#b9c4d6" stroke-width="4"/>
+      </svg>
+      <div>
+        <h3>Дыроколил документы</h3>
+        <p>Выравнивал стопки листов и пробивал отверстия. Важно было делать это ровно и не задевать текст, чтобы дело потом легко читалось.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Папка, прошитая нитью">
+        <rect x="85" y="30" width="150" height="125" rx="5" fill="#f7edcf" stroke="#c5ad70" stroke-width="2"/>
+        <path d="M108 30V155" stroke="#c5ad70" stroke-width="2"/>
+        <path d="M108 60V125" stroke="#b3392f" stroke-width="4" stroke-dasharray="10 6"/>
+        <path d="M108 92C70 95 75 135 45 140M108 92C75 85 65 110 40 105" fill="none" stroke="#b3392f" stroke-width="3"/>
+        <text x="172" y="98" text-anchor="middle" font-size="24" font-family="Arial" fill="#5b4a1f">ДЕЛО</text>
+      </svg>
+      <div>
+        <h3>Сшивал дела</h3>
+        <p>Собирал листы по порядку, прошивал их нитью и закреплял в обложке. Сшитое дело не рассыпается, и листы в нем не теряются.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Бланк описи и ручка">
+        <rect x="80" y="18" width="140" height="148" rx="4" fill="#fff" stroke="#9aa9c2" stroke-width="2"/>
+        <text x="150" y="42" text-anchor="middle" font-size="15" font-family="Arial" fill="#14284b">ОПИСЬ</text>
+        <path d="M92 54H208V152H92ZM92 74H208M92 94H208M92 114H208M92 134H208M112 54V152M180 54V152" fill="none" stroke="#9aa9c2" stroke-width="2"/>
+        <path d="M250 45L205 125" stroke="#2459c4" stroke-width="9" stroke-linecap="round"/>
+        <path d="M205 125L199 137" stroke="#14284b" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h3>Составлял описи</h3>
+        <p>Вносил в таблицу сведения о материалах дела и номера страниц. По описи можно быстро найти нужный документ, не перелистывая весь том.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Архивная коробка с делами">
+        <rect x="100" y="35" width="24" height="70" fill="#fff" stroke="#9aa9c2" stroke-width="2"/>
+        <rect x="128" y="28" width="24" height="77" fill="#f7edcf" stroke="#c5ad70" stroke-width="2"/>
+        <rect x="156" y="38" width="24" height="67" fill="#fff" stroke="#9aa9c2" stroke-width="2"/>
+        <rect x="184" y="30" width="24" height="75" fill="#f7edcf" stroke="#c5ad70" stroke-width="2"/>
+        <rect x="80" y="80" width="160" height="82" rx="4" fill="#c4935a" stroke="#91673a" stroke-width="2"/>
+        <rect x="138" y="100" width="44" height="14" rx="7" fill="#79532c"/>
+      </svg>
+      <div>
+        <h3>Складывал дела в коробки</h3>
+        <p>Раскладывал готовые тома по коробкам и следил за порядком, чтобы их было удобно хранить и доставать.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Архивный стеллаж с папками">
+        <path d="M60 15V168M260 15V168M60 85H260M60 158H260M60 15H260" stroke="#8a5a33" stroke-width="7"/>
+        <g stroke="#7f8da5" stroke-width="1.5">
+          <rect x="72" y="32" width="20" height="49" fill="#fff"/>
+          <rect x="95" y="28" width="20" height="53" fill="#27497f"/>
+          <rect x="118" y="35" width="20" height="46" fill="#f7edcf"/>
+          <rect x="141" y="30" width="20" height="51" fill="#fff"/>
+          <rect x="190" y="30" width="20" height="51" fill="#b3392f"/>
+          <rect x="213" y="34" width="20" height="47" fill="#fff"/>
+          <rect x="72" y="103" width="20" height="51" fill="#f7edcf"/>
+          <rect x="95" y="100" width="20" height="54" fill="#fff"/>
+          <rect x="150" y="105" width="20" height="49" fill="#27497f"/>
+          <rect x="173" y="100" width="20" height="54" fill="#fff"/>
+          <rect x="196" y="106" width="20" height="48" fill="#f7edcf"/>
+        </g>
+      </svg>
+      <div>
+        <h3>Разбирался в архиве</h3>
+        <p>Сортировал папки и тома, разбирал накопившиеся стопки и помогал поддерживать порядок среди большого количества бумаг.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="process">
+  <h2>Путь одного дела</h2>
+  <ol>
+    <li>Разобрать документы и сложить их в нужном порядке.</li>
+    <li>Выровнять листы и пробить отверстия дыроколом.</li>
+    <li>Заполнить опись и указать номера страниц.</li>
+    <li>Сшить документы и закрепить их в обложке.</li>
+    <li>Положить готовое дело в коробку для хранения в архиве.</li>
+  </ol>
+</section>
+
+<section id="photos">
+  <h2>Фотографии с практики</h2>
+  <div class="gallery">
+    <figure>
+      <img src="https://fb7f89f5-ad23-41fe-a653-bda6e9ca3160.selstorage.ru/users/dd924737-45ec-424c-98ec-dcbb7e99cee8/bots/62c509d1-a186-46e0-a5f8-5dc561e670cf/4a689819-1b6f-42e4-bad8-cfe3dfe0c094.jpg" alt="Стопка дел, дырокол и ножницы на столе">
+      <figcaption>Рабочее место: дела, дырокол, игла и ножницы</figcaption>
+    </figure>
+    <figure>
+      <img src="https://fb7f89f5-ad23-41fe-a653-bda6e9ca3160.selstorage.ru/users/dd924737-45ec-424c-98ec-dcbb7e99cee8/bots/62c509d1-a186-46e0-a5f8-5dc561e670cf/5994bf28-1263-4909-a964-12c1289ac6e9.jpg" alt="Тома дел рядом с коробками">
+      <figcaption>Оформленные тома перед укладкой в коробки</figcaption>
+    </figure>
+    <figure>
+      <img src="https://fb7f89f5-ad23-41fe-a653-bda6e9ca3160.selstorage.ru/users/dd924737-45ec-424c-98ec-dcbb7e99cee8/bots/62c509d1-a186-46e0-a5f8-5dc561e670cf/a19c09b5-62ca-4630-902c-f8af1aa61205.jpg" alt="Стопка сшитых дел">
+      <figcaption>Дела, прошитые нитью</figcaption>
+    </figure>
+    <figure>
+      <img src="https://fb7f89f5-ad23-41fe-a653-bda6e9ca3160.selstorage.ru/users/dd924737-45ec-424c-98ec-dcbb7e99cee8/bots/62c509d1-a186-46e0-a5f8-5dc561e670cf/e5b6b031-9a26-4243-8d5f-15e22edce1e3.jpg" alt="Высокие стопки документов">
+      <figcaption>Столько бумаг приходилось разбирать</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="result">
+  <div class="final">
+    <h2>Как мне понравилось там работать</h2>
+    <p>Практика мне понравилась. Сначала количество бумаг удивляло, но постепенно я разобрался, что и в каком порядке делать, и работа пошла увереннее.</p>
+    <p>Больше всего мне понравилось видеть результат: из беспорядочной стопки листов получалось аккуратное дело с описью, готовое к хранению.</p>
+    <p>Я стал внимательнее и усидчивее и понял, как много в работе МВД зависит от порядка в документах. Это был полезный опыт, и я рад, что проходил практику именно там.</p>
+  </div>
+</section>
+
+<footer>Сайт о прохождении практики в МВД, 2026 год</footer>
+
+</body>
+</html>
